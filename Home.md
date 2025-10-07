@@ -5,6 +5,8 @@ A list of all commits in the master branch with notes about their contribution u
 
 | Commit  | Commit Message                                     | Upstream Contribution
 | ------- | -------------------------------------------------- | ---------------------
+| d52f310 | Increase solve timer precision                     |
+| 2314790 | Disable edits while solving to prevent segfaults   | Make PR
 | fd6446f | Fix thread safety issues with undo/redo            | Undo PR
 | ff94527 | Message on undo/redo about what was undone/redone  | Undo PR
 | afba80b | Disable undo/redo menu items when cannot undo/redo | Undo PR
